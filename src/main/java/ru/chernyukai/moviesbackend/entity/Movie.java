@@ -17,7 +17,7 @@ public class Movie {
     private Long id;
 
     @NotBlank(message = "Название фильма не может быть пустым")
-    @Size(min = 2, max = 100, message = "Длина названия должна быть от 2 до 100 символов") // [cite: 165]
+    @Size(min = 2, max = 100, message = "Длина названия должна быть от 2 до 100 символов")
     @Column(nullable = false)
     private String title;
 
